@@ -112,13 +112,13 @@ export const CONTACT_INFO = {
       id: 'facebook',
       label: 'Facebook',
       handle: 'M/S Jisan Traders',
-      url: 'https://facebook.com/jisantraders',
+      url: 'https://www.facebook.com/jisan.talukder.50',
     },
     {
       id: 'instagram',
       label: 'Instagram',
-      handle: '@jisantraders',
-      url: 'https://instagram.com/jisantraders',
+      handle: '@jisan_talukdar14',
+      url: 'https://www.instagram.com/jisan_talukdar14/',
     },
   ],
 };
@@ -178,7 +178,7 @@ export const BUSINESS_DIVISIONS = [
       {
         id: 'biz-video',
         type: 'video',
-        src: '/media/business/HnVideoEditor_2026_12_04_113853790.mp4',
+        src: '/media/business/HnVideoEditor_2026_12_04_113833214.mp4',
         title: 'M/S Jisan Traders — Store Video',
         caption: 'Inside & storefront overview at Sirajdikhan Bazar',
       },
@@ -217,7 +217,7 @@ export const BUSINESS_DIVISIONS = [
       {
         id: 'groc-3',
         type: 'video',
-        src: '/media/business/HnVideoEditor_2026_12_04_113853790.mp4',
+        src: '/media/business/HnVideoEditor_2026_12_04_113833214.mp4',
         title: 'Store & Inventory Walkthrough',
         caption: 'Video overview of M/S Jisan Traders supply operations',
       },
@@ -256,7 +256,7 @@ export const BUSINESS_DIVISIONS = [
       {
         id: 'stat-3',
         type: 'video',
-        src: '/media/business/HnVideoEditor_2026_12_04_113853790.mp4',
+        src: '/media/business/HnVideoEditor_2026_12_04_113833214.mp4',
         title: 'Store Walkthrough Clip',
         caption: 'Video preview of M/S Jisan Traders operations',
       },
@@ -295,7 +295,7 @@ export const BUSINESS_DIVISIONS = [
       {
         id: 'hard-3',
         type: 'video',
-        src: '/media/business/HnVideoEditor_2026_12_04_113853790.mp4',
+        src: '/media/business/HnVideoEditor_2026_12_04_113833214.mp4',
         title: 'Store & Hardware Counter Tour',
         caption: 'Video overview of M/S Jisan Traders',
       },
